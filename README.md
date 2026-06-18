@@ -76,7 +76,6 @@ npx serve
 ## 📬 Contact
 
 📍 Gandhinagar, Gujarat, India
-📞 +91 95740 96334
 ✉️ info@evergreenbiotech.in
 
 ---
